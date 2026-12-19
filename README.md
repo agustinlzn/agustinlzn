@@ -1,35 +1,8 @@
-**Software Engineer** & **Full-Stack Dev.**
+**Full-stack engineer** working in TypeScript, React, Next.js and Node.js, remote from Argentina (GMT-3). Lately I build AI agents and measure them.
 
-4+ years of experience as a software engineer specialized in building, testing, and maintaining scalable systems.
+- **[Finpilot](https://finpilot.agustinlzn.com)**: an investment tracker for portfolios spread across markets and currencies. Its AI agent can only draft changes, and the user approves every write. I built its eval (dev and held-out cases, confidence intervals, an LLM judge calibrated against human labels, mutation tests) and ran ten pre-registered experiments on it. [How I test it](https://agustinlzn.com/evals) · [MCP server](https://github.com/agustinlzn/finpilot-mcp), on [npm](https://www.npmjs.com/package/@agustinlzn/finpilot-mcp)
+- **[Bimtrazer](https://bimtrazer.com)**: a construction-tech SaaS, where I lead the frontend and a product team of five. I helped move its API to gRPC, with zero outages since launch, and built its 3D digital twins in Three.js.
 
----
+**Stack:** TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Supabase, AWS, Vercel AI SDK, Anthropic API, MCP, Vitest, Playwright.
 
-• **Frontend**
-
-Modern development, responsive design, and ux-driven UI.
-
-> Native apps or web-based React.js, Next.js, Three.js, CSS3, HTML5._
-
-
-• **Backend**
-
-Scalable server-side programming, microservices, and RESTful API design.
-
-> _Node.js, TypeScript, Supabase, SQL, NoSQL._
-
-• **Cloud & infra**
-
-Experience deploying and scaling cloud-native applications.
-
-> _AWS (Lambda, S3, DynamoDB, ECR, EventBridge, EC2), Serverless Framework, Vercel._
-
-• **AI Stack**
-
-AI-driven workflows and integrations.
-
-<!--
-<a href="https://cv.gustn.co" target="_blank">
-  <img alt="Gustn.co" src="https://img.shields.io/badge/cv-gustn.co-blue">
-</a>
--->
-<a href="https://www.linkedin.com/in/agustinlzn" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+[agustinlzn.com](https://agustinlzn.com) · [LinkedIn](https://www.linkedin.com/in/agustinlzn)
